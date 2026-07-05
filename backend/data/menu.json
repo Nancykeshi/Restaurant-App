@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "Margherita Pizza",
+      "description": "Classic tomato sauce, fresh mozzarella, and basil",
+      "price": 14.99,
+      "category": "Pizza",
+      "vegetarian": true,
+      "spicy": false
+    },
+    {
+      "id": 2,
+      "name": "Caesar Salad",
+      "description": "Romaine lettuce, parmesan, croutons, and Caesar dressing",
+      "price": 9.99,
+      "category": "Salads",
+      "vegetarian": true,
+      "spicy": false
+    },
+    {
+      "id": 3,
+      "name": "Grilled Salmon",
+      "description": "Fresh Atlantic salmon with lemon butter sauce",
+      "price": 24.99,
+      "category": "Seafood",
+      "vegetarian": false,
+      "spicy": false
+    },
+    {
+      "id": 4,
+      "name": "Spicy Pasta Arrabbiata",
+      "description": "Penne pasta in spicy tomato sauce with garlic",
+      "price": 16.99,
+      "category": "Pasta",
+      "vegetarian": true,
+      "spicy": true
+    },
+    {
+      "id": 5,
+      "name": "Chocolate Lava Cake",
+      "description": "Warm chocolate cake with molten center",
+      "price": 7.99,
+      "category": "Desserts",
+      "vegetarian": true,
+      "spicy": false
+    },
+    {
+      "id": 6,
+      "name": "Classic Burger",
+      "description": "Angus beef burger with cheddar, lettuce, and tomato",
+      "price": 13.99,
+      "category": "Main Course",
+      "vegetarian": false,
+      "spicy": false
+    }
+  ]
+}
